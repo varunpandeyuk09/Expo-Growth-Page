@@ -5,7 +5,7 @@ import { Calendar, Briefcase, Users, TrendingUp } from 'lucide-react'
 const stats = [
   { end: 6, suffix: '+', label: 'Years of Experience', icon: Calendar },
   { end: 1000, suffix: '+', label: 'A/B Tests Conducted', icon: Briefcase },
-  { end: 80, suffix: '+', label: 'Happy Clients', icon: Users },
+  { end: 20, suffix: '+', label: 'Happy Clients', icon: Users },
   { end: 85, suffix: '%', label: 'Average Conversion Lift', icon: TrendingUp },
 ]
 
