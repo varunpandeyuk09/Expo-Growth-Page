@@ -1,13 +1,8 @@
 import CountUp from 'react-countup'
-import { Calendar, Briefcase, Users, TrendingUp } from 'lucide-react'
+import { achievements } from '@/data/achievements'
 
 
-const stats = [
-  { end: 6, suffix: '+', label: 'Years of Experience', icon: Calendar },
-  { end: 1000, suffix: '+', label: 'A/B Tests Conducted', icon: Briefcase },
-  { end: 20, suffix: '+', label: 'Happy Clients', icon: Users },
-  { end: 85, suffix: '%', label: 'Average Conversion Lift', icon: TrendingUp },
-]
+const homeStats = achievements.filter((item) => item.showOnHome)
 
 
 
@@ -21,10 +16,10 @@ export default function StatsSection() {
         </div>
 
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6 mt-12 md:mt-16 stats-grid">
-          {stats.map(({ end, suffix, label, icon: Icon }) => (
-            <div key={label} className="bg-white rounded-xl sm:rounded-2xl p-4 sm:p-6 lg:p-8 shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300 text-center relative flex flex-col justify-center stats-card">
+          {homeStats.map(({ id, numericEnd, suffix, label, icon: Icon }) => (
+            <div key={id} className="bg-white rounded-xl sm:rounded-2xl p-4 sm:p-6 lg:p-8 shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300 text-center relative flex flex-col justify-center stats-card">
               <Icon className="w-5 h-5 sm:w-6 sm:h-6 text-brand absolute top-3 right-3 sm:top-6 sm:right-6 opacity-50 sm:opacity-100 stats-icon" />
-              <CountUp end={end} suffix={suffix} duration={2} enableScrollSpy scrollSpyOnce className="font-heading font-bold text-2xl sm:text-3xl md:text-4xl text-brand mt-2 sm:mt-0 stats-number" />
+              <CountUp end={numericEnd} suffix={suffix} duration={2} enableScrollSpy scrollSpyOnce className="font-heading font-bold text-2xl sm:text-3xl md:text-4xl text-brand mt-2 sm:mt-0 stats-number" />
               <p className="mt-1 sm:mt-2 font-ui font-medium text-xs sm:text-sm text-text-secondary leading-tight stats-card-label">{label}</p>
             </div>
           ))}
