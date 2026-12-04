@@ -1,0 +1,6 @@
+export const testimonials = [
+  { id: '1', quote: 'ExpoGrowth transformed our outdated website into a modern, high-performing platform. Their attention to detail and technical expertise exceeded our expectations. Sales increased by 35% within the first month.', author: 'Sarah Kim', title: 'CEO, Bloom Beauty', initials: 'SK', rating: 5 },
+  { id: '2', quote: 'Working with ExpoGrowth was seamless from start to finish. They understood our vision immediately and delivered a landing page that converts at 3x our previous rate. Highly recommended!', author: 'James Mitchell', title: 'Founder, LaunchPad Tech', initials: 'JM', rating: 5 },
+  { id: '3', quote: 'The team\'s expertise in Shopify development is unmatched. They built custom sections that perfectly match our brand and the store performs incredibly well. A true technical partner.', author: 'Priya Sharma', title: 'Marketing Director, StyleHub', initials: 'PS', rating: 5 },
+  { id: '4', quote: 'ExpoGrowth delivered our healthcare platform ahead of schedule with impeccable code quality. Their frontend skills are world-class and the dashboard is beautiful and intuitive.', author: 'Dr. Michael Chen', title: 'CTO, HealthTrack', initials: 'MC', rating: 5 },
+]
