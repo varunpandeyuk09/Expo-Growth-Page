@@ -65,13 +65,17 @@ export const projects = [
     beforeImage: 'https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?auto=format&fit=crop&q=80&w=1200',
     afterImage: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=1200',
     image: '/images/Welcome-To-Gear-Elevation.png',
+    approach: 'We added a dedicated “Shop Best-Sellers” section immediately below the homepage features section. The new section showcases six selected products in a horizontally navigable carousel, with product images, names, short descriptions, customer rating counts, current and original prices, and discount labels. Navigation arrows allow desktop users to browse the product selection, while the responsive carousel displays fewer products at a time on smaller screens. Each product card links directly to its corresponding product page, providing a clear path from product discovery to purchase.'
+
   },
+
   {
     id: '7', title: 'Precision Garage Door', category: 'Landing Pages', industry: 'Home Services / Repair',
     tech: 'Next.js, Tailwind CSS, Framer Motion', description: 'High-converting landing page for a local garage door repair service, featuring quick appointment booking, emergency service highlights, and customer trust signals.',
     beforeImage: 'https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&q=80&w=1200',
     afterImage: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=1200',
     image: '/images/Precision-Garage-Door.png',
+    approach: 'We redesigned the landing page with a clearer structure and stronger focus on booking and phone enquiries. The new hero section introduces the service, highlights key benefits, and provides prominent Book Now and click-to-call CTAs alongside customer ratings and trust badges. We added a visual repair services section with an image carousel, expanded the reasons to choose Precision into dedicated benefit cards, and introduced an easy online booking section explaining the appointment process. Additional sections showcase team members, community involvement, service locations with embedded maps, and further appointment CTAs. The redesign also improves the visibility of customer testimonials and reinforces trust throughout the page. The variation is intended to make important information easier to discover and encourage visitors to take action.'
   },
   {
     id: '8', title: 'Bathroom Mountain', category: 'Custom Development', industry: 'Retail / E-commerce',
@@ -319,7 +323,7 @@ export const projects = [
 },
 {
   id: '30',
-  title: 'Test 7.01 - Homepage Business Class Hero & Content Section Redesign',
+  title: 'Homepage Business Class Hero & Content Section Redesign',
   category: 'A/B Testing',
   industry: 'Travel & Aviation',
   tech: 'CRO, UX/UI Optimization, A/B Testing',
