@@ -1,0 +1,6 @@
+
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/llackktume2a/public_html/
+    - /bin/cp -R app/dist/. $DEPLOYPATH
