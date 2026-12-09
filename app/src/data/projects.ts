@@ -697,4 +697,16 @@ afterImage: '/images/productcardctatreatment.webp',
 image: '/images/productcardctatreatment.webp',
 approach: 'Created two variants: one replacing Add to Cart with Learn more and another adding a quantity selector with a default value of 1 while retaining Add to Cart functionality.'
 },
+{
+id: '61',
+title: 'Federation University Contact Page Redesign',
+category: 'Landing Pages',
+industry: 'Education & Higher Education',
+tech: 'JavaScript, HTML, CSS',
+description: 'Redesigned the contact page with a sticky information panel, wider form layout, simplified copy, and improved form presentation.',
+beforeImage: '/images/federationuniversitycontactcontrol.webp',
+afterImage: '/images/federationuniversitycontacttreatment.webp',
+image: '/images/federationuniversitycontacttreatment.webp',
+approach: 'Rebuilt the page layout using a two-column structure with a left-side information panel and a right-side scrollable contact form. Updated form field widths, labels, placeholders, headings, and CTA styling to align with the approved Option 2 design.'
+}
 ]
