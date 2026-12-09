@@ -106,3 +106,12 @@ The project utilizes a strict design system managed via Tailwind CSS.
 2. **Editing the Navigation**: Open `src/components/layout/Header.tsx` to add or remove links from the top navigation bar.
 3. **Changing the Copyright Year**: Open `src/components/layout/Footer.tsx`. (Note: It is already programmed to dynamically fetch the current year via `new Date().getFullYear()`).
 4. **Modifying Animations**: Check `src/components/animations/`. We use a unified `AnimatedSection` wrapper to ensure scroll-reveal animations are consistent across the entire site.
+
+
+use these 
+
+npm run build --prefix app
+
+git add .
+git commit -m "updated"
+git push origin main
