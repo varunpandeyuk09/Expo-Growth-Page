@@ -1,4 +1,3 @@
-
 # Dependencies
 node_modules/
 
@@ -11,8 +10,9 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-# Build output
-# dist is intentionally NOT ignored for cPanel deployment
+# Build output (Explicitly allow dist for cPanel deployment)
+!dist/
+!dist/**
 dist-ssr/
 *.local
 
