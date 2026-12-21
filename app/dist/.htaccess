@@ -1,0 +1,14 @@
+# SPA fallback for Apache / cPanel
+# Serves index.html for client-side routes like /portfolio, /portfolio/64, /services/slug
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # Do not rewrite existing files or directories (assets, images, favicon, etc.)
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+
+  # Route everything else through the React app
+  RewriteRule ^ /index.html [L]
+</IfModule>

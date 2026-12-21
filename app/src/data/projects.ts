@@ -700,7 +700,7 @@ approach: 'Created two variants: one replacing Add to Cart with Learn more and a
 {
 id: '61',
 title: 'Federation University Contact Page Redesign',
-category: 'Landing Pages',
+category: 'A/B Testing',
 industry: 'Education & Higher Education',
 tech: 'JavaScript, HTML, CSS',
 description: 'Redesigned the contact page with a sticky information panel, wider form layout, simplified copy, and improved form presentation.',
@@ -772,6 +772,19 @@ beforeImage: '/images/simplicityfuneralshomepagedesktopcontrol.webp',
 afterImage: '/images/simplicityfuneralshomepagedesktoptreatment.webp',
 image: '/images/simplicityfuneralshomepagedesktoptreatment.webp',
 approach: 'Implemented a desktop-only variation (screens wider than 1024px) with a scoped body class and CSS. Injected a USP bar into the hero with three service benefits and a Google 5.0 rating chip that smooth-scrolls to the reviews widget, refreshed the hero avatar images and changed the secondary hero CTA to Contact Us. Added a three-card grid below the hero (Plan a funeral now, Pre-plan a funeral, Explore pricing) with new icons, copy and pill CTAs, overlapped upward onto the hero and styled with a blue top border. Inserted a fixed sticky banner linking to Upcoming Funerals that hides on scroll down and reveals on scroll up while adjusting the header offset; also refined hero height, typography and reviews spacing.',
+imageFit: 'contain' as const,
+},
+{
+id: '67',
+title: 'Vidabox - PLP Scrollable Product Thumbnails',
+category: 'A/B Testing',
+industry: 'Technology / Kiosk & Display Hardware',
+tech: 'CRO, JavaScript, Swiper, Fetch API, A/B Testing',
+description: 'Added a scrollable product image gallery to each product card on the Vidabox Kiosks category listing page across all devices. Images are pulled from each product\'s detail page and shown in a swipeable carousel with arrows and clickable pagination dots, so visitors can preview multiple product images without leaving the listing. The test aimed to improve product discovery and engagement directly from the PLP.',
+beforeImage: '/images/vidaboxplpthumbnailscontrol.webp',
+afterImage: '/images/vidaboxplpthumbnailstreatment.webp',
+image: '/images/vidaboxplpthumbnailstreatment.webp',
+approach: 'Loaded Swiper from CDN and waited for the category product cards. For each card, fetched its linked PDP, parsed the HTML and collected gallery image URLs from the more-views and zoom selectors, removing duplicates. Where a product had multiple images, hid the original card image and badges and injected a Swiper carousel into the image area with prev/next arrows, clickable pagination dots and looping for 3+ images. Processed cards in batches of five with a short delay, and intercepted clicks on carousel controls so using arrows or dots did not trigger the product link. Applies to all devices and only enhances products with more than one image.',
 imageFit: 'contain' as const,
 }
 ]

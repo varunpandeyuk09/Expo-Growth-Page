@@ -20,6 +20,7 @@ const BlogDetailPage = lazy(() => import('@/pages/BlogDetailPage'))
 const ContactPage = lazy(() => import('@/pages/ContactPage'))
 const PrivacyPage = lazy(() => import('@/pages/PrivacyPage'))
 const TermsPage = lazy(() => import('@/pages/TermsPage'))
+const NotFoundPage = lazy(() => import('@/pages/NotFoundPage'))
 
 const CaseStudyPage = lazy(() => import('@/pages/CaseStudyPage'))
 
@@ -46,6 +47,7 @@ function PageWrapper() {
           <Route path="/contact" element={<ContactPage />} />
           <Route path="/privacy" element={<PrivacyPage />} />
           <Route path="/terms" element={<TermsPage />} />
+          <Route path="*" element={<NotFoundPage />} />
         </Routes>
       </motion.div>
     </AnimatePresence>
