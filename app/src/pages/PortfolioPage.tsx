@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { motion, AnimatePresence } from 'motion/react'
 import { ArrowUpRight } from 'lucide-react'
@@ -24,6 +24,68 @@ function PortfolioHero() {
 }
 
 import SEO from '@/components/SEO'
+
+function ExpandableCardText({ text, variant }: { text: string; variant: 'impact' | 'description' }) {
+  const [expanded, setExpanded] = useState(false)
+  const [canExpand, setCanExpand] = useState(false)
+  const textRef = useRef<HTMLParagraphElement>(null)
+
+  useEffect(() => {
+    const el = textRef.current
+    if (!el) return
+
+    const checkOverflow = () => {
+      const lineHeight = parseFloat(window.getComputedStyle(el).lineHeight)
+      if (!lineHeight) return
+      setCanExpand(el.scrollHeight > lineHeight * 2 + 1)
+    }
+
+    checkOverflow()
+    window.addEventListener('resize', checkOverflow)
+    return () => window.removeEventListener('resize', checkOverflow)
+  }, [text])
+
+  const textClassName = variant === 'impact'
+    ? `portfolio-card-impact-text text-green-800 text-sm font-semibold leading-relaxed ${expanded ? '' : 'line-clamp-2'}`
+    : `portfolio-card-description text-text-secondary text-[15px] leading-relaxed ${expanded ? '' : 'line-clamp-2'}`
+
+  const toggleClassName = variant === 'impact'
+    ? 'text-green-800 hover:text-green-900'
+    : 'text-brand hover:text-brand/80'
+
+  const description = (
+    <p ref={textRef} className={textClassName}>
+      {text}
+    </p>
+  )
+
+  const toggleButton = canExpand && (
+    <button
+      type="button"
+      onClick={() => setExpanded(prev => !prev)}
+      aria-expanded={expanded}
+      className={`portfolio-card-read-toggle mt-2 text-sm font-bold underline underline-offset-2 cursor-pointer ${toggleClassName}`}
+    >
+      {expanded ? 'Read less' : 'Read more'}
+    </button>
+  )
+
+  if (variant === 'impact') {
+    return (
+      <div className="portfolio-card-impact bg-green-50 border border-green-200 p-4 rounded-xl mb-6">
+        {description}
+        {toggleButton}
+      </div>
+    )
+  }
+
+  return (
+    <div className="portfolio-card-description-wrap mb-6">
+      {description}
+      {toggleButton}
+    </div>
+  )
+}
 
 export default function PortfolioPage() {
   const [active, setActive] = useState('All')
@@ -82,13 +144,9 @@ export default function PortfolioPage() {
                     
                     {/* Highlighted Box for A/B Testing Results */}
                     {project.category === 'A/B Testing' ? (
-                      <div className="portfolio-card-impact bg-green-50 border border-green-200 p-4 rounded-xl mb-6">
-                        <p className="portfolio-card-impact-text text-green-800 text-sm font-semibold leading-relaxed">
-                          {project.description}
-                        </p>
-                      </div>
+                      <ExpandableCardText text={project.description} variant="impact" />
                     ) : (
-                      <p className="portfolio-card-description text-text-secondary text-[15px] leading-relaxed mb-6">{project.description}</p>
+                      <ExpandableCardText text={project.description} variant="description" />
                     )}
 
                     {/* View Case Study Button moved to the bottom */}
