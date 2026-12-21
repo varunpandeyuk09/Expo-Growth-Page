@@ -786,5 +786,18 @@ afterImage: '/images/vidaboxplpthumbnailstreatment.webp',
 image: '/images/vidaboxplpthumbnailstreatment.webp',
 approach: 'Loaded Swiper from CDN and waited for the category product cards. For each card, fetched its linked PDP, parsed the HTML and collected gallery image URLs from the more-views and zoom selectors, removing duplicates. Where a product had multiple images, hid the original card image and badges and injected a Swiper carousel into the image area with prev/next arrows, clickable pagination dots and looping for 3+ images. Processed cards in batches of five with a short delay, and intercepted clicks on carousel controls so using arrows or dots did not trigger the product link. Applies to all devices and only enhances products with more than one image.',
 imageFit: 'contain' as const,
+},
+{
+id: '68',
+title: 'SmartSign - PDP Direct Landers: Modified Similar Products Module',
+category: 'A/B Testing',
+industry: 'Signage / Custom Printing',
+tech: 'CRO, JavaScript, CSS, Convert.com, A/B Testing',
+description: 'Tested repositioning the Similar Products module on SmartSign product detail pages for desktop visitors who land directly on a PDP. For direct landers, the existing module is moved higher up the page near the product heading, with its header copy hidden and spacing tidied, so shoppers see relevant alternatives sooner. The test measured engagement with the Similar Products cards alongside Add to Cart, purchases, conversion rate and revenue.',
+beforeImage: '/images/smartsignsimilarproductscontrol.webp',
+afterImage: '/images/smartsignsimilarproductstreatment.webp',
+image: '/images/smartsignsimilarproductstreatment.webp',
+approach: 'Desktop-only script (screen width > 992px) that waits for the Similar Products module, adds an EG-PDP-DIRECT body class and skips visitors whose referrer is the same hostname so only direct PDP landers see the variation. Moved the existing #similarProducts section directly below the product heading yarnball element using insertAdjacentElement, then used scoped CSS to hide the module header paragraph, remove top padding from the H1 and drop the top border from the recent products section. Added delegated click listeners in share.js for #similarProducts links (primary engagement metric) and Add to Cart buttons for secondary tracking.',
+imageFit: 'contain' as const,
 }
 ]
