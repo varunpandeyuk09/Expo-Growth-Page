@@ -16,7 +16,7 @@ function PortfolioHero() {
       <div className="portfolio-hero-container container-main text-center">
         <p className="portfolio-hero-label section-label">PORTFOLIO</p>
         <h1 className="portfolio-hero-title font-heading font-bold text-3xl md:text-5xl text-navy mt-4">Our Recent Work</h1>
-        <p className="portfolio-hero-description mt-5 text-text-secondary text-lg max-w-2xl mx-auto">Explore our portfolio of projects across various industries and technologies.</p>
+        <p className="portfolio-hero-description mt-5 text-text-secondary text-lg max-w-2xl mx-auto">Explore our portfolio of <strong className="font-heading font-bold text-navy">{projects.length} projects</strong> across various industries and technologies.</p>
         <p className="portfolio-hero-breadcrumb mt-6 text-text-muted text-sm"><Link to="/" className="portfolio-hero-home-link text-brand hover:underline">Home</Link> / Portfolio</p>
       </div>
     </section>

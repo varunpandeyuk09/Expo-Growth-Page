@@ -799,5 +799,18 @@ afterImage: '/images/smartsignsimilarproductstreatment.webp',
 image: '/images/smartsignsimilarproductstreatment.webp',
 approach: 'Desktop-only script (screen width > 992px) that waits for the Similar Products module, adds an EG-PDP-DIRECT body class and skips visitors whose referrer is the same hostname so only direct PDP landers see the variation. Moved the existing #similarProducts section directly below the product heading yarnball element using insertAdjacentElement, then used scoped CSS to hide the module header paragraph, remove top padding from the H1 and drop the top border from the recent products section. Added delegated click listeners in share.js for #similarProducts links (primary engagement metric) and Add to Cart buttons for secondary tracking.',
 imageFit: 'contain' as const,
+},
+{
+id: '69',
+title: 'Dekra - Page Content Sections to Tabs',
+category: 'A/B Testing',
+industry: 'Education & Training',
+tech: 'CRO, JavaScript, HTML, CSS, A/B Testing',
+description: 'Converted the vertically stacked content sections on DEKRA PLP course pages into a tabbed layout to reduce overall page height and create a cleaner, more user-friendly page across all devices. Existing content sections are grouped under tabs based on their headings, with the first tab open by default while key info, funding and contact sections remain outside the tabs. The tab bar sits above the content, scrolls horizontally on mobile and highlights the active tab in DEKRA green.',
+beforeImage: '/images/dekracontenttabstocontrol.webp',
+afterImage: '/images/dekracontenttabstotreatment.webp',
+image: '/images/dekracontenttabstotreatment.webp',
+approach: 'Waited for the seminar teaser and course content sections, added a scoped EG-contentTab body class and collected the content blocks inside the main container that contain a heading. Excluded fixed sections (Weitere nützliche Informationen, Staatliche Förderung für Ladungssicherung Schulungen and the contact section) so everything from the first excluded block stays outside the tabs. Built the tab bar and content wrappers with JS, moved each heading block group into its own panel, used the heading text as the tab label (truncated with CSS ellipsis), and hid all but the first panel. Tab clicks toggle active state and panel visibility; CSS adds DEKRA green active styling, a bordered tab row and horizontal scrolling with smaller tabs under 767px.',
+imageFit: 'contain' as const,
 }
 ]
