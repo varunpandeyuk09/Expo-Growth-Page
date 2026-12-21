@@ -812,5 +812,18 @@ afterImage: '/images/dekracontenttabstotreatment.webp',
 image: '/images/dekracontenttabstotreatment.webp',
 approach: 'Waited for the seminar teaser and course content sections, added a scoped EG-contentTab body class and collected the content blocks inside the main container that contain a heading. Excluded fixed sections (Weitere nützliche Informationen, Staatliche Förderung für Ladungssicherung Schulungen and the contact section) so everything from the first excluded block stays outside the tabs. Built the tab bar and content wrappers with JS, moved each heading block group into its own panel, used the heading text as the tab label (truncated with CSS ellipsis), and hid all but the first panel. Tab clicks toggle active state and panel visibility; CSS adds DEKRA green active styling, a bordered tab row and horizontal scrolling with smaller tabs under 767px.',
 imageFit: 'contain' as const,
+},
+{
+id: '70',
+title: 'PCLiquidations - Show the Sidecart on Mobile Upon Adding a Product to the Cart',
+category: 'Custom Development',
+industry: 'E-commerce / Refurbished IT Hardware',
+tech: 'CRO, JavaScript, CSS, IsaacCart, A/B Testing',
+description: 'Tested auto-showing the revamped side cart on mobile when shoppers add a product to the cart, matching the desktop experience across sitewide mobile traffic. The variation opens the cart drawer after add-to-cart, applies the desktop cart improvements (grouped items, moved quantity controls, cleaner options summary, Change Options dialog and savings display) and adds a Go to cart page link at the bottom. The test aimed to improve clarity, make it easier to continue shopping and drive a higher conversion rate, with revenue per user as the guardrail metric.',
+beforeImage: '/images/pcliquidationssidecartcontrol.webp',
+afterImage: '/images/pcliquidationssidecarttreatment.webp',
+image: '/images/pcliquidationssidecarttreatment.webp',
+approach: 'Overrode the IsaacCart isWindowable check to return true whenever #cartPopOver exists, so mobile add-to-cart opens the popover side cart like desktop, and locked background scroll on #btn_addtocart click, releasing it when the popup or overlay closer is clicked. Grouped each cart item with its extras, cloned the quantity form into the options area with synced input and +/- buttons, moved the strike price before the current price, cleaned savings and description text, filtered options by category (Laptops, Apple & Mac, All-in-One) and appended Warranty wording. Added a Change Options dialog header with close icon, injected a Go to cart page link under the checkout button and patched XHR to re-run init after /cart updates. Scoped CSS applies the desktop side cart styling plus mobile tweaks under 768px.',
+imageFit: 'contain' as const,
 }
 ]
